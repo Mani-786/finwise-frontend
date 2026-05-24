@@ -1,4 +1,4 @@
-const API_URL = 'https://[YOUR-RAILWAY-URL-HERE].up.railway.app/chat';
+const API_URL = 'https://finwise-backend-production.up.railway.app/chat';
 
 export async function sendToPythonAPI(message: string): Promise<string> {
   try {
