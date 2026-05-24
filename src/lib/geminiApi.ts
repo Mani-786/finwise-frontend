@@ -1,4 +1,4 @@
-const API_URL = 'https://emptiness-backward-matted.ngrok-free.dev/chat';
+const API_URL = 'https://[YOUR-RAILWAY-URL-HERE].up.railway.app/chat';
 
 export async function sendToPythonAPI(message: string): Promise<string> {
   try {
@@ -19,7 +19,7 @@ export async function sendToPythonAPI(message: string): Promise<string> {
     return data.reply ?? data.response ?? data.message ?? 'No response from server';
   } catch (error) {
     if (error instanceof TypeError && error.message.includes('fetch')) {
-      return 'Unable to connect to Python API server. Make sure it is running on http://localhost:8000';
+      return 'Unable to connect to the server. Please try again later.';
     }
     throw error;
   }
